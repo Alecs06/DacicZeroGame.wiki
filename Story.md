@@ -1,4 +1,4 @@
-# Characters
+# Lame human characters
 
 Leader bro dude - dad of chosen one protag
 brain guy - not a robot sadly
@@ -6,6 +6,7 @@ muscle guy
 medic guy
 tech guy
 poet guy
+human female - love interest bc ofc
 philosopher
 
 # Worldbuilding
@@ -44,7 +45,16 @@ brain guy figures out how to hide from satellites with cloak thingis and they sk
 
 veteran leader is sharpening sword, concerned about the group, next mission is tough; they're doing skirmishes in enemy teritorry; we see muscle and brain
 
-sica doesn't work in the mission (no shit sherlock), best friend of leader sacrifices to save the chosen one (worth?)
+sica doesn't work in the mission (who saw that one coming), best friend of leader sacrifices to save the chosen one (worth?)
 
-they decide to get falxes instead of explosives
+they decide to get falxes instead of explosives (at what point is it natural selection?)
 
+## Endgame
+
+final battle at muntii orastiei
+
+Zamolxis apare in pesteri si ii da enlighten la protag about his past and shit (then God peaces out), then he gets his love interest
+
+everyone else is dead because they used falxes instead of guns and bombs (insert darwin meme here)
+
+mc gets defeated and nearly dies (imagine if he had an RPG); falls into convenient pit; vine tipa si ii da revive unfortunately; ii ok o sa-l omoare botii most likely (there's a reason swords got phased out over the 2nd Amendment)
