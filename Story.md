@@ -12,13 +12,13 @@ philosopher
 
 # Worldbuilding
 
-Zamolxis exista, ig nu io pasat de OG daci
+Zamolxis exista
 
 year 2197, technology unites into a master villain, takes over the world, has a fleet of networked LIDAR satelites which can scan 15 m underground 
 
 every human has a neuralink and lives in VR
 
-doomsday nuts and conspiracy theorists around the globe all separately thought in the 2020's that technology will cause the end of humanity; they go into wilderness and are all exterminated by robots, except for a group of archeologists in Romania, who decide to literally live like daci in vagauni pe la 20-35 m; there are now thousands of these little shits in the caves; ei afla ca the system will make an upgrade to the scan depth to 40 m
+doomsday nuts and conspiracy theorists around the globe all separately thought in the 2020's that technology will cause the end of humanity; they go into wilderness and are all exterminated by robots, except for a group of archeologists in Romania, who decide to literally live like daci in vagauni pe la 20-35 m; there are now thousands of them in the caves; ei afla ca the system will make an upgrade to the scan depth to 40 m
 
 humans use dacic weapons: 
 
@@ -32,7 +32,7 @@ falx
 
 lowest level bots are dumb
 
-weakpoint at bottom (why not use explosives?)
+weakpoint at bottom
 
 bot suggestions: 
 
@@ -42,20 +42,20 @@ bot suggestions:
 
 ## Scene 1
 
-brain guy figures out how to hide from satellites with cloak thingis and they skirmish under them
+brain guy figures out how to hide from satellites with stealth cloak thingis and they skirmish under them
 
 veteran leader is sharpening sword, concerned about the group, next mission is tough; they're doing skirmishes in enemy teritorry; we see muscle and brain
 
-sica doesn't work in the mission (who saw that one coming), best friend of leader sacrifices to save the chosen one (worth?)
+sica doesn't work in the mission, best friend of leader sacrifices to save the chosen one
 
-they decide to get falxes instead of explosives (at what point is it natural selection?)
+they decide to get falxes
 
 ## Endgame
 
-final one-sided massacre adica batalie scuze at muntii orastiei
+final battle at muntii orastiei
 
-Zamolxis apare in pesteri si ii da enlighten la protag about his past and shit (then God peaces out, makes sense, humanity clearly is a failure), then he gets his love interest
+Zamolxis apare in pesteri si ii da enlighten la protag about his past then he gets his love interest
 
-everyone else is dead because they used falxes instead of guns and bombs (insert darwin meme here) (insert picard meme here)
+everyone else is dead
 
-mc gets defeated and nearly dies (imagine if he had an RPG); falls into convenient pit; vine tipa si ii da revive unfortunately; ii ok o sa-l omoare botii most likely (there's a reason swords got phased out over the 2nd Amendment)
+mc gets defeated and nearly dies; falls into a pit; vine tipa si ii da revive
