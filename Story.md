@@ -26,6 +26,7 @@ there are now thousands of these little shits in the caves
 brain figures out how to hide from satellites with cloak thingis and they skirmish under them
 
 dacic weapons: 
+
 sica
 
 ![sica](https://github.com/user-attachments/assets/5e61568a-c572-4c06-86bd-0b260b4f72ac)
@@ -39,4 +40,5 @@ lowest level bots are dumb
 weakpoint at bottom (why not use explosives?)
 
 bot suggestions: 
+
 ![bots](https://github.com/user-attachments/assets/8422dfc6-4a21-40d1-a7bd-f32a74a46c19)
