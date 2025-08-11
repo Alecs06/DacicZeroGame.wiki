@@ -1,6 +1,6 @@
 # Human characters
 
-Leader guy - dad of chosen one protag
+leader guy - dad of chosen one protag
 
 brain guy
 
