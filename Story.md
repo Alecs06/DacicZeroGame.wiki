@@ -28,7 +28,7 @@ every human has a neuralink and lives in VR
 
 doomsday nuts and conspiracy theorists around the globe all separately thought in the 2020's that technology will cause the end of humanity; they go into wilderness and are all exterminated by robots, except for a group of archeologists in Romania, who decide to literally live like daci in vagauni pe la 20-35 m; there are now thousands of them in the caves; ei afla ca the system will make an upgrade to the scan depth to 40 m
 
-humans attack during funky weather, like electric storms and use dacic weapons: 
+humans fight during funky weather, like electric storms and use dacic weapons: 
 
 sica
 
