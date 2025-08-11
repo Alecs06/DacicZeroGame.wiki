@@ -10,7 +10,7 @@ philosopher
 
 # Worldbuilding
 
-zamolxis exista, ig nu io pasat de OG daci
+Zamolxis exista, ig nu io pasat de OG daci
 
 year 2197, technology unites into a master villain, takes over the world, has a fleet of networked LIDAR satelites which can scan 15 m underground 
 
