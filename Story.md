@@ -9,7 +9,7 @@ philosopher
 
 # Plot 1
 
-## introduce 10 protags including chosen goldy boi, care o sa aiba o tipa emoloaica(?) numita rescuturme; wolves alegorie
+introduce 10 protags including chosen goldy boi, care o sa aiba o tipa emoloaica(?) numita rescuturme; wolves alegorie
 
 ## Scene 1
 
@@ -22,3 +22,9 @@ every human has a neuralink and lives in VR
 doomsday nuts and conspiracy theorists around the globe all separately thought in the 2020's that technology will cause the end of humanity; they go into wilderness and are all exterminated by robots, except for a group of archeologists in Romania, who decide to live like daci in vagauni pe la 20-35 m; ei afla ca the system will make an upgrade to the scan depth to 40 m
 
 brain figures out how to hide from satellites with magic plot shields and they skirmish under them
+
+dacic weapons: 
+sica
+![sica](https://github.com/user-attachments/assets/5e61568a-c572-4c06-86bd-0b260b4f72ac)
+falx
+![falx](https://github.com/user-attachments/assets/4782c7e8-2ba8-471b-bba1-3802db0f77d2)
