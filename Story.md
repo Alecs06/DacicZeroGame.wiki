@@ -1,13 +1,21 @@
 # Human characters
 
-Leader bro dude - dad of chosen one protag
-brain guy - not a robot sadly
+Leader guy - dad of chosen one protag
+
+brain guy
+
 muscle guy
+
 medic guy
+
 tech guy
+
 poet guy
+
 joker guy
-human female - love interest bc ofc
+
+human female - love interest
+
 philosopher
 
 # Worldbuilding
