@@ -6,6 +6,7 @@ muscle guy
 medic guy
 tech guy
 poet guy
+joker guy
 human female - love interest bc ofc
 philosopher
 
@@ -51,10 +52,10 @@ they decide to get falxes instead of explosives (at what point is it natural sel
 
 ## Endgame
 
-final battle at muntii orastiei
+final one-sided massacre adica batalie scuze at muntii orastiei
 
-Zamolxis apare in pesteri si ii da enlighten la protag about his past and shit (then God peaces out), then he gets his love interest
+Zamolxis apare in pesteri si ii da enlighten la protag about his past and shit (then God peaces out, makes sense, humanity clearly is a failure), then he gets his love interest
 
-everyone else is dead because they used falxes instead of guns and bombs (insert darwin meme here)
+everyone else is dead because they used falxes instead of guns and bombs (insert darwin meme here) (insert picard meme here)
 
 mc gets defeated and nearly dies (imagine if he had an RPG); falls into convenient pit; vine tipa si ii da revive unfortunately; ii ok o sa-l omoare botii most likely (there's a reason swords got phased out over the 2nd Amendment)
