@@ -62,7 +62,7 @@ they decide to get falxes
 
 final battle at muntii orastiei
 
-Zamolxis apare in pesteri si ii da enlighten la protag about his past then he gets his love interest
+Zamolxis apare in pesteri si ii da enlighten la protag about his past, then he gets his love interest
 
 everyone else is dead
 
