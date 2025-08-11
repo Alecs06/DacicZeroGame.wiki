@@ -1,4 +1,4 @@
-# Lame human characters
+# Human characters
 
 Leader bro dude - dad of chosen one protag
 brain guy - not a robot sadly
