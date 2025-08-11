@@ -19,7 +19,7 @@ year 2197, technology unites into a master villain, takes over the world, has a 
 
 every human has a neuralink and lives in VR
 
-doomsday nuts and conspiracy theorists around the globe all separately thought in the 2020's that technology will cause the end of humanity; they go into wilderness and are all exterminated by robots, except for a group of archeologists in Romania, who decide to live like daci in vagauni pe la 20-35 m; ei afla ca the system will make an upgrade to the scan depth to 40 m
+doomsday nuts and conspiracy theorists around the globe all separately thought in the 2020's that technology will cause the end of humanity; they go into wilderness and are all exterminated by robots, except for a group of archeologists in Romania, who decide to literally live like daci in vagauni pe la 20-35 m; ei afla ca the system will make an upgrade to the scan depth to 40 m
 
 there are now thousands of these little shits in the caves
 
@@ -42,3 +42,5 @@ weakpoint at bottom (why not use explosives?)
 bot suggestions: 
 
 ![bots](https://github.com/user-attachments/assets/8422dfc6-4a21-40d1-a7bd-f32a74a46c19)
+
+
