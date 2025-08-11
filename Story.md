@@ -14,7 +14,7 @@ poet guy
 
 joker guy
 
-human female - love interest
+girl
 
 philosopher
 
