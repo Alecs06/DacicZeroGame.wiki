@@ -2,7 +2,7 @@
 
 leader guy - dad of chosen one protag
 
-brain guy
+smart scientist guy - "Brain"
 
 muscle guy
 
