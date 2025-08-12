@@ -45,6 +45,7 @@ weakpoint at bottom
 bot suggestions: 
 
 ![bots](https://github.com/user-attachments/assets/8422dfc6-4a21-40d1-a7bd-f32a74a46c19)
+![roombas](https://github.com/user-attachments/assets/c2a8df26-402e-4e4a-b3ae-f54e56452ce7)
 
 # Plot 1
 
