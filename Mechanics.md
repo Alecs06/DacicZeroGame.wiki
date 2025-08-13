@@ -1,2 +1,3 @@
-adapt and stuff
-gotta get the brain guy and tech guy to get upgrades - definitely not vendors trust me bro
+melee/limited ranged to take out robots
+
+robots are armed with hitscan weapons and only see in a cone in front of them
